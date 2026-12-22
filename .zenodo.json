@@ -1,0 +1,21 @@
+{
+  "title": "phy-bo-pa: Code and data for \"Geometry-Aware Multi-Objective Bayesian Optimization for CMOS Power Amplifier Design: Evaluating Physical Knowledge Integration\"",
+  "upload_type": "software",
+  "description": "Optimization framework code, per-evaluation logs of every campaign, and simulated performance datasets accompanying the Knowledge-Based Systems article \"Geometry-Aware Multi-Objective Bayesian Optimization for CMOS Power Amplifier Design: Evaluating Physical Knowledge Integration\". Foundry PDK models and spiral-inductor cell parameters are withheld under a non-disclosure agreement with the foundry.",
+  "creators": [
+    {"name": "Jayarajan, Jithish", "affiliation": "Singapore University of Technology and Design"},
+    {"name": "Ang, Jer Shuan", "affiliation": "Singapore University of Technology and Design"},
+    {"name": "Thangarasu, Bharatha Kumar", "affiliation": "Tianjin University"},
+    {"name": "Mahalingam, Nagarajan", "affiliation": "Tianjin University"},
+    {"name": "Yeo, Kiat Seng", "affiliation": "Singapore University of Technology and Design; Tianjin University"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "Bayesian optimization",
+    "multi-objective optimization",
+    "CMOS power amplifier",
+    "physics-informed machine learning",
+    "analog/RF design automation"
+  ]
+}
